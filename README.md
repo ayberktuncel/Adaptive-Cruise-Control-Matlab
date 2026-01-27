@@ -16,7 +16,7 @@ Simulink modeli, endüstriyel "Model Tabanlı Tasarım" (Model-Based Design) pre
     * Lider aracın hızı (Referans) ile bizim aracımızın hızı arasındaki farkın integralini alarak anlık **Takip Mesafesini** hesaplar ($x = \int (v_{lider} - v_{ego}) dt$).
 2.  **ACC Controller (Kontrolcü - Beyin):**
     * Sensörden gelen "Gerçek Mesafe" ile kullanıcının belirlediği "Hedef Mesafe"yi (20m) karşılaştırır.
-    * Oluşan hatayı ($e(t)$) PID algoritması ile işleyerek araca ne kadar hızlanması veya yavaşlaması gerektiği komutunu üretir.
+    * Oluşan hatayı (e(t)) PID algoritması ile işleyerek araca ne kadar hızlanması veya yavaşlaması gerektiği komutunu üretir.
 3.  **Ego Vehicle Dynamics (Araç Modeli):**
     * Kontrolcüden gelen komutun fiziksel araca uygulandığı kısımdır.
     * Motor/Şasi gecikmeleri ve hız limitleri burada modellenmiştir.
